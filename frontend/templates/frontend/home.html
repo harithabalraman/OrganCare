@@ -1,0 +1,406 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7faf8">
+    <title>OrganCare - Give Hope. Save Lives.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'frontend/css/home.css' %}">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#" aria-label="OrganCare home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M16 27.5S5.5 21 5.5 12.2A5.7 5.7 0 0 1 16 9.1a5.7 5.7 0 0 1 10.5 3.1C26.5 21 16 27.5 16 27.5Z"/><path d="M16 10v9m-4-5h8"/></svg>
+                </span>
+                <span>Organ<span>Care</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a class="active" href="#home">Home</a>
+                <a href="#process">How It Works</a>
+                <a href="#stories">Success Stories</a>
+                <a href="#about">About Us</a>
+                <a href="#resources">Resources</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="login-link" type="button" data-auth-open="login">Log in</button>
+                <button class="button button-small" type="button" data-auth-open="register">Register <span aria-hidden="true">→</span></button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-orb hero-orb-one"></div>
+            <div class="hero-orb hero-orb-two"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="eyebrow"><span></span> Organ donation saves lives</div>
+                    <h1>Give hope.<br><em>Save lives.</em></h1>
+                    <p>Every organ donor creates a chance for someone to live a fuller, healthier life. Join a community that turns compassion into hope.</p>
+                    <div class="hero-actions">
+                        <button class="button" type="button" data-auth-open="register">Become a donor <span aria-hidden="true">→</span></button>
+                        <a class="text-link" href="#process"><span class="play">▶</span> How it works</a>
+                    </div>
+                    <div class="trust-row">
+                        <div class="avatars" aria-label="Community members">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="">
+                        </div>
+                        <div><strong>12,000+</strong><span>Lives touched</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-label="Organ donor holding a heart-shaped sign">
+                    <div class="visual-arch"></div>
+                    <img class="hero-image" src="https://images.unsplash.com/photo-1578496781985-452d4a934d50?auto=format&fit=crop&w=900&q=88" alt="Volunteer smiling outdoors">
+                    <div class="floating-card card-donor">
+                        <span class="card-icon">♥</span>
+                        <div><strong>2,847</strong><small>Active donors</small></div>
+                    </div>
+                    <div class="floating-card card-match">
+                        <span class="match-ring">✓</span>
+                        <div><strong>Match found</strong><small>Care team notified</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="impact">
+            <div class="container impact-grid">
+                <div class="impact-item"><strong>38K+</strong><span>People on the waiting list</span></div>
+                <div class="impact-item"><strong>1 donor</strong><span>Can save up to 8 lives</span></div>
+                <div class="impact-item"><strong>24/7</strong><span>Care and support</span></div>
+                <div class="impact-item"><strong>100%</strong><span>Transparent matching</span></div>
+            </div>
+        </section>
+
+        <section class="process section" id="process">
+            <div class="container">
+                <div class="section-heading">
+                    <div><div class="eyebrow"><span></span> The process</div><h2>Small step.<br><em>Life-changing impact.</em></h2></div>
+                    <p>From registration to follow-up care, we guide you and your family with clarity and compassion.</p>
+                </div>
+                <div class="process-grid">
+                    <article class="process-card">
+                        <div class="process-number">01</div>
+                        <div class="process-icon">♡</div>
+                        <h3>Register your choice</h3>
+                        <p>Create your donor profile and let your loved ones know your decision.</p>
+                        <a href="#register">Get started →</a>
+                    </article>
+                    <article class="process-card featured">
+                        <div class="process-number">02</div>
+                        <div class="process-icon">◎</div>
+                        <h3>Find a match</h3>
+                        <p>Medical teams evaluate compatibility through a secure, private process.</p>
+                        <a href="#resources">Learn about matching →</a>
+                    </article>
+                    <article class="process-card">
+                        <div class="process-number">03</div>
+                        <div class="process-icon">✦</div>
+                        <h3>Make a difference</h3>
+                        <p>One selfless decision can restore health and create a brighter future.</p>
+                        <a href="#stories">Read stories →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="stories section" id="stories">
+            <div class="container story-carousel" aria-label="OrganCare success stories">
+                <div class="story-track">
+                    <article class="story-slide active">
+                        <div class="story-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=85" alt="Maya smiling outdoors">
+                            <div class="story-badge"><strong>9 years</strong><span>of a new life</span></div>
+                        </div>
+                        <div class="story-copy">
+                            <div class="eyebrow"><span></span> Real stories</div>
+                            <blockquote>“My transplant gave me more than my health back. It gave me tomorrow.”</blockquote>
+                            <p>— Maya, kidney transplant recipient</p>
+                            <button class="text-link arrow-link story-read" type="button" data-story-read="maya">Read Maya's story <span>→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="story-slide">
+                        <div class="story-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85" alt="Daniel smiling at the camera">
+                            <div class="story-badge"><strong>14 years</strong><span>of hope</span></div>
+                        </div>
+                        <div class="story-copy">
+                            <div class="eyebrow"><span></span> Real stories</div>
+                            <blockquote>“A stranger's generosity helped me become a father, a runner, and myself again.”</blockquote>
+                            <p>— Daniel, liver transplant recipient</p>
+                            <button class="text-link arrow-link story-read" type="button" data-story-read="daniel">Read Daniel's story <span>→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="story-slide">
+                        <div class="story-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Priya smiling in a warm portrait">
+                            <div class="story-badge"><strong>3 years</strong><span>heart-healthy</span></div>
+                        </div>
+                        <div class="story-copy">
+                            <div class="eyebrow"><span></span> Real stories</div>
+                            <blockquote>“Every heartbeat now reminds me that one family's courage changed everything.”</blockquote>
+                            <p>— Priya, heart transplant recipient</p>
+                            <button class="text-link arrow-link story-read" type="button" data-story-read="priya">Read Priya's story <span>→</span></button>
+                        </div>
+                    </article>
+
+                    <article class="story-slide">
+                        <div class="story-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85" alt="Michael smiling outdoors">
+                            <div class="story-badge"><strong>1 promise</strong><span>kept alive</span></div>
+                        </div>
+                        <div class="story-copy">
+                            <div class="eyebrow"><span></span> Donor families</div>
+                            <blockquote>“Registering in my brother's name felt like turning grief into help for others.”</blockquote>
+                            <p>— Michael, organ donor family advocate</p>
+                            <button class="text-link arrow-link story-read" type="button" data-story-read="michael">Read Michael's story <span>→</span></button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="story-controls">
+                    <button class="story-arrow story-prev" type="button" aria-label="Previous story">←</button>
+                    <div class="story-dots" role="tablist" aria-label="Choose a story">
+                        <button class="story-dot active" type="button" role="tab" aria-label="Story 1" aria-selected="true"></button>
+                        <button class="story-dot" type="button" role="tab" aria-label="Story 2" aria-selected="false"></button>
+                        <button class="story-dot" type="button" role="tab" aria-label="Story 3" aria-selected="false"></button>
+                        <button class="story-dot" type="button" role="tab" aria-label="Story 4" aria-selected="false"></button>
+                    </div>
+                    <button class="story-arrow story-next" type="button" aria-label="Next story">→</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="resource-modal" id="resource-modal" aria-hidden="true">
+            <div class="resource-modal-backdrop" data-resource-close></div>
+            <article class="resource-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="resource-modal-title">
+                <button class="resource-modal-close" type="button" aria-label="Close resources" data-resource-close>×</button>
+                <div class="eyebrow"><span></span> OrganCare resource</div>
+                <h2 id="resource-modal-title"></h2>
+                <p id="resource-modal-intro"></p>
+                <div id="resource-modal-list" class="resource-modal-list"></div>
+                <button class="resource-modal-action" type="button" data-resource-close>Got it <span>→</span></button>
+            </article>
+        </div>
+
+        <div class="story-modal" id="story-modal" aria-hidden="true">
+            <div class="story-modal-backdrop" data-story-close></div>
+            <article class="story-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="story-modal-name">
+                <button class="story-modal-close" type="button" aria-label="Close story" data-story-close>×</button>
+                <div class="story-modal-layout">
+                    <div class="story-modal-image">
+                        <img id="story-modal-img" src="" alt="">
+                        <span id="story-modal-badge"></span>
+                    </div>
+                    <div class="story-modal-content">
+                        <div class="eyebrow"><span></span> <span id="story-modal-eyebrow">A life-changing story</span></div>
+                        <h2 id="story-modal-name"></h2>
+                        <blockquote id="story-modal-quote"></blockquote>
+                        <div id="story-modal-body"></div>
+                        <p class="story-modal-credit" id="story-modal-credit"></p>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <section class="resources section" id="resources">
+            <div class="container">
+                <div class="section-heading resources-heading">
+                    <div>
+                        <div class="eyebrow"><span></span> Helpful resources</div>
+                        <h2>Clear guidance.<br><em>Every step of the way.</em></h2>
+                    </div>
+                    <p>Explore trusted information for donors, recipients, and families as you prepare for your next decision.</p>
+                </div>
+
+                <div class="resource-grid">
+                    <article class="resource-card">
+                        <div class="resource-icon">♡</div>
+                        <span class="resource-type">For donors</span>
+                        <h3>Become an organ donor</h3>
+                        <p>Learn eligibility, the registration process, and how to discuss your decision with loved ones.</p>
+                        <button class="resource-link" type="button" data-resource="donor">Explore guide <span>→</span></button>
+                    </article>
+                    <article class="resource-card">
+                        <div class="resource-icon">＋</div>
+                        <span class="resource-type">For recipients</span>
+                        <h3>Prepare for transplant</h3>
+                        <p>Understand waitlists, medical assessments, surgery preparation, and recovery support.</p>
+                        <button class="resource-link" type="button" data-resource="recipient">View resources <span>→</span></button>
+                    </article>
+                    <article class="resource-card">
+                        <div class="resource-icon">◎</div>
+                        <span class="resource-type">For families</span>
+                        <h3>Support and counseling</h3>
+                        <p>Find emotional support, practical next steps, and guidance for family conversations.</p>
+                        <button class="resource-link" type="button" data-resource="family">Get support <span>→</span></button>
+                    </article>
+                </div>
+
+                <div class="resource-faq">
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>How does organ matching work?</span><span class="faq-plus">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Organ matching considers medical factors such as blood type, tissue compatibility, organ size, medical urgency, and time on the waiting list. Doctors and transplant teams make the final clinical decisions.</p>
+                    </div>
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Can my family override my donor registration?</span><span class="faq-plus">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Registration laws vary by location. The strongest approach is to complete any available official registration and have clear conversations with family members about your wishes.</p>
+                    </div>
+                    <button class="faq-question" type="button" aria-expanded="false">
+                        <span>Is organ donation available after every death?</span><span class="faq-plus">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. Donation depends on where and how death occurs, medical suitability, timing, and local rules. Trained donation professionals make suitability decisions confidentially.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="{% static 'heart.jpg' %}" alt="Anatomical heart illustration">
+                    <div class="about-badge">
+                        <strong>12,000+</strong>
+                        <span>people supported</span>
+                    </div>
+                </div>
+                <div class="about-copy">
+                    <div class="eyebrow"><span></span> About OrganCare</div>
+                    <h2>Turning compassion into <em>possibility.</em></h2>
+                    <p class="about-lead">OrganCare is a supportive platform connecting people interested in organ donation, transplant recipients, families, and care resources.</p>
+                    <p>We believe every person deserves clear information, respectful guidance, and a compassionate path forward. Our mission is to help communities understand organ donation without pressure or confusion.</p>
+                    <div class="about-values">
+                        <div><strong>01</strong><span><b>People first</b><small>Every story and decision is treated with dignity.</small></span></div>
+                        <div><strong>02</strong><span><b>Clear information</b><small>Simple, practical guidance for informed choices.</small></span></div>
+                        <div><strong>03</strong><span><b>Trusted support</b><small>Resources designed around donors and families.</small></span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta section" id="register">
+            <div class="container cta-inner">
+                <div>
+                    <div class="eyebrow light"><span></span> One decision matters</div>
+                    <h2>Ready to give<br>someone a second chance?</h2>
+                </div>
+                <div class="cta-actions">
+                    <button class="button button-light" type="button" data-auth-open="register">Register as a donor <span>→</span></button>
+                    <a class="button button-outline" href="#resources">Find care and support <span>→</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="auth-modal" id="auth-modal" aria-hidden="true">
+        <div class="auth-backdrop" data-auth-close></div>
+        <div class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+            <button class="auth-close" type="button" aria-label="Close" data-auth-close>×</button>
+            <div class="auth-header">
+                <div class="auth-brand brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M16 27.5S5.5 21 5.5 12.2A5.7 5.7 0 0 1 16 9.1a5.7 5.7 0 0 1 10.5 3.1C26.5 21 16 27.5 16 27.5Z"/><path d="M16 10v9m-4-5h8"/></svg>
+                </div>
+                <h2 id="auth-title">Welcome to OrganCare</h2>
+                <p id="auth-subtitle">Sign in to continue</p>
+            </div>
+
+            <div class="auth-tabs" role="tablist">
+                <button class="auth-tab active" type="button" role="tab" data-auth-tab="login" aria-selected="true">Sign In</button>
+                <button class="auth-tab" type="button" role="tab" data-auth-tab="register" aria-selected="false">Register</button>
+            </div>
+
+            <form class="auth-form" id="login-form" data-auth-panel="login">
+                <label>Email address
+                    <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                </label>
+                <label>Password
+                    <span class="password-field">
+                        <input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+                        <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                    </span>
+                </label>
+                <div class="form-options">
+                    <label class="check-label"><input type="checkbox" name="remember"> <span>Remember me</span></label>
+                    <a href="#">Forgot password?</a>
+                </div>
+                <button class="auth-submit" type="submit">Sign In <span>→</span></button>
+            </form>
+
+            <form class="auth-form" id="register-form" data-auth-panel="register" hidden>
+                <div class="name-fields">
+                    <label>First name
+                        <input type="text" name="first_name" placeholder="First name" autocomplete="given-name" required>
+                    </label>
+                    <label>Last name
+                        <input type="text" name="last_name" placeholder="Last name" autocomplete="family-name" required>
+                    </label>
+                </div>
+                <label>Email address
+                    <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                </label>
+                <label>I am registering as
+                    <select name="role" required>
+                        <option value="" selected disabled>Select your role</option>
+                        <option value="donor">Organ donor</option>
+                        <option value="recipient">Organ recipient</option>
+                        <option value="family">Family member or advocate</option>
+                    </select>
+                </label>
+                <label>Create password
+                    <span class="password-field">
+                        <input type="password" name="password" placeholder="Minimum 8 characters" minlength="8" autocomplete="new-password" required>
+                        <button type="button" class="password-toggle" aria-label="Show password">Show</button>
+                    </span>
+                </label>
+                <label class="check-label consent-label">
+                    <input type="checkbox" name="consent" required>
+                    <span>I agree to the terms and consent to being contacted about organ care.</span>
+                </label>
+                <button class="auth-submit" type="submit">Create Account <span>→</span></button>
+            </form>
+
+            <p class="auth-status" role="status"></p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <a class="brand footer-brand" href="#">
+                    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 27.5S5.5 21 5.5 12.2A5.7 5.7 0 0 1 16 9.1a5.7 5.7 0 0 1 10.5 3.1C26.5 21 16 27.5 16 27.5Z"/><path d="M16 10v9m-4-5h8"/></svg></span>
+                    <span>Organ<span>Care</span></span>
+                </a>
+                <p>Connecting generosity with possibility.</p>
+            </div>
+            <div><strong>Explore</strong><a href="#process">How it works</a><a href="#stories">Stories</a><a href="#resources">Resources</a></div>
+            <div><strong>Support</strong><a href="#resources">For donors</a><a href="#resources">For recipients</a><a href="mailto:care@organcare.example">Contact us</a></div>
+            <div><strong>Stay connected</strong><p>Updates, stories, and hope—occasionally.</p><form class="subscribe"><input type="email" placeholder="Email address" aria-label="Email address"><button type="submit" aria-label="Subscribe">→</button></form></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 OrganCare</span><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </footer>
+
+    <script src="{% static 'frontend/js/home.js' %}"></script>
+</body>
+</html>
